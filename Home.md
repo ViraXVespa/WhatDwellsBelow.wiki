@@ -4,7 +4,7 @@
 A gamepad-first dungeon-delving extraction RPG. You descend into a shifting dungeon, fight, gather, and mine — and try to get back out with what you're carrying. Death loses almost everything you brought down. A clean extraction banks permanent progress. Something dwells below. The game won't tell you what; that's yours to find.
 
 **Where do I play it?**
-On itch.io: https://viraxvespa.itch.io/wdb — version 0.1.0 lands December 10, 2026, as a Windows build. Xbox is the primary development focus, but there is no Xbox build yet; at 0.1.0 the playable build is Windows via itch. There is no browser build.
+On itch.io: https://viraxvespa.itch.io/wdb — version 0.1.0 lands December 19, 2026, as a Windows build. Xbox is the primary development focus, but there is no Xbox build yet; at 0.1.0 the playable build is Windows via itch. There is no browser build.
 
 **What does it cost?**
 Pay what you want. The default is $5; paying less — including nothing — is an option at checkout, just not the default.
